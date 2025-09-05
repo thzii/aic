@@ -1,0 +1,158 @@
+[
+  {
+    "query_file": "data\\queries-pack-0\\query-p1-5-trake.txt",
+    "submission_file": "submission\\query-p1-5-trake.csv",
+    "query_analysis": {
+      "primary_activity": "fish_cooking",
+      "confidence": 0.5,
+      "detected_patterns": {
+        "keywords": [
+          "cá",
+          "fish",
+          "chiên",
+          "fry",
+          "tô",
+          "bowl",
+          "đũa",
+          "chopstick"
+        ],
+        "actions": [
+          "cho",
+          "put",
+          "đổ",
+          "pour",
+          "trộn",
+          "mix",
+          "kiểm tra",
+          "check"
+        ],
+        "objects": [
+          "cá",
+          "fish",
+          "bột",
+          "flour",
+          "dầu",
+          "oil",
+          "tô",
+          "bowl"
+        ],
+        "video_patterns": [
+          "L25",
+          "L24",
+          "L26"
+        ]
+      },
+      "semantic_score": 0.6608333333333334
+    },
+    "video_evaluation": {
+      "video_relevance_score": 1.0,
+      "video_diversity_score": 1.0,
+      "semantic_alignment_score": 0.0,
+      "overall_video_score": 0.7,
+      "recommendations": [
+        "Better align video selection with query semantics"
+      ]
+    },
+    "temporal_evaluation": {
+      "chronological_score": 1.0,
+      "gap_consistency_score": 1.0,
+      "frame_distribution_score": 1.0,
+      "overall_temporal_score": 1.0,
+      "recommendations": []
+    },
+    "coverage_evaluation": {
+      "event_coverage_score": 0.0,
+      "frame_count_consistency": 1.0,
+      "event_sequence_score": 1.0,
+      "overall_coverage_score": 1.0,
+      "recommendations": []
+    },
+    "overall_accuracy": 0.8799999999999999,
+    "recommendations": [
+      "Better align video selection with query semantics"
+    ],
+    "statistics": {
+      "total_results": 10,
+      "unique_videos": 10,
+      "expected_events": 3
+    }
+  },
+  {
+    "query_file": "data\\queries-pack-0\\query-p1-6-trake.txt",
+    "submission_file": "submission\\query-p1-6-trake.csv",
+    "query_analysis": {
+      "primary_activity": "bread_baking",
+      "confidence": 0.5222222222222223,
+      "detected_patterns": {
+        "keywords": [
+          "bánh",
+          "bread",
+          "bánh mì",
+          "cắt",
+          "cut",
+          "nướng",
+          "bake",
+          "chảo",
+          "pan"
+        ],
+        "actions": [
+          "cắt",
+          "cut",
+          "nướng",
+          "bake",
+          "rắc",
+          "sprinkle",
+          "lật",
+          "flip"
+        ],
+        "objects": [
+          "bánh",
+          "bread",
+          "dao",
+          "knife",
+          "bột",
+          "flour",
+          "thịt",
+          "meat"
+        ],
+        "video_patterns": [
+          "L26",
+          "L25"
+        ]
+      },
+      "semantic_score": 0.6916666666666668
+    },
+    "video_evaluation": {
+      "video_relevance_score": 0.7,
+      "video_diversity_score": 1.0,
+      "semantic_alignment_score": 0.5222222222222223,
+      "overall_video_score": 0.7366666666666666,
+      "recommendations": [
+        "Improve video relevance to query content"
+      ]
+    },
+    "temporal_evaluation": {
+      "chronological_score": 1.0,
+      "gap_consistency_score": 1.0,
+      "frame_distribution_score": 1.0,
+      "overall_temporal_score": 1.0,
+      "recommendations": []
+    },
+    "coverage_evaluation": {
+      "event_coverage_score": 0.0,
+      "frame_count_consistency": 1.0,
+      "event_sequence_score": 1.0,
+      "overall_coverage_score": 1.0,
+      "recommendations": []
+    },
+    "overall_accuracy": 0.8946666666666667,
+    "recommendations": [
+      "Improve video relevance to query content"
+    ],
+    "statistics": {
+      "total_results": 10,
+      "unique_videos": 10,
+      "expected_events": 3
+    }
+  }
+]

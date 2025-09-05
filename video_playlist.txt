@@ -1,0 +1,72 @@
+# Video Playlist for query-p1-5-trake
+# Generated on: C:\Users\ADMIN\OneDrive - y1zrr\251\Ai\demo2
+
+# Result 1: L25_V002
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Lịch sử  Chuyên đề 10  Sự phát triển  các nước TBCN sau CTTG thứ 2
+# URL: https://youtube.com/watch?v=yLYlXtDDNvc
+# Frames: [58, 175, 293]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=yLYlXtDDNvc&t=0s
+
+# Result 2: L25_V007
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Địa lý  Chuyên đề 10  Các kỹ năng trong môn địa lý
+# URL: https://youtube.com/watch?v=7kvm0E6QNkk
+# Frames: [105, 315, 526]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=7kvm0E6QNkk&t=0s
+
+# Result 3: L25_V011
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Lịch sử  Chuyên đề 9  Các tổ chức quốc tế
+# URL: https://youtube.com/watch?v=HXihXzTfPtU
+# Frames: [53, 159, 265]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=HXihXzTfPtU&t=0s
+
+# Result 4: L25_V016
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Địa lý  Chuyên đề 9  Các vùng kinh tết Việt Nam - Phần 3
+# URL: https://youtube.com/watch?v=MJNkgDwKYN0
+# Frames: [70, 211, 352]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=MJNkgDwKYN0&t=0s
+
+# Result 5: L25_V024
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Địa lý  Chuyên đề 8  Các vùng kinh tết Việt Nam - Phần 2
+# URL: https://youtube.com/watch?v=xWrR5mJFtuI
+# Frames: [66, 198, 330]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=xWrR5mJFtuI&t=0s
+
+# Result 6: L25_V026
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn GDCD  Chuyên đề 7  Công dân với các quyền Tự do - Dân chủ
+# URL: https://youtube.com/watch?v=0rB3Q6VD_-o
+# Frames: [72, 217, 363]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=0rB3Q6VD_-o&t=0s
+
+# Result 7: L25_V033
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Địa lý  Chuyên đề 7  Các vùng kinh tế Việt Nam - Phần 1
+# URL: https://youtube.com/watch?v=aFxEctSNt6A
+# Frames: [80, 240, 401]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=aFxEctSNt6A&t=0s
+
+# Result 8: L25_V034
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Toán  Chuyên đề 7  Các bài toán về khối tròn xoay
+# URL: https://youtube.com/watch?v=DGGWhygiKfM
+# Frames: [71, 213, 355]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=DGGWhygiKfM&t=0s
+
+# Result 9: L25_V037
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Lịch sử  Chuyên đề 6  Các cao trào CM trong cuộc ĐTGĐL(1930-1945)
+# URL: https://youtube.com/watch?v=VXCHMOWZtPA
+# Frames: [53, 159, 265]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=VXCHMOWZtPA&t=0s
+
+# Result 10: L25_V040
+# Title: BÍ QUYẾT ÔN THI THPT 2024  Môn Vật lý  Chuyên đề 6  Các loại máy điện - Sự truyền tải điện
+# URL: https://youtube.com/watch?v=s-Q__1F3K20
+# Frames: [64, 193, 322]
+# Times: ['0.00s', '0.00s', '0.00s']
+https://youtube.com/watch?v=s-Q__1F3K20&t=0s

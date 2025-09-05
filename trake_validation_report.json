@@ -1,0 +1,646 @@
+[
+  {
+    "query_file": "data\\queries-pack-0\\query-p1-5-trake.txt",
+    "submission_file": "submission\\query-p1-5-trake.csv",
+    "query_validation": {
+      "valid": true,
+      "events": [
+        {
+          "number": "E1",
+          "description": "Người đầu bếp cho cá vào một tô màu trắng. Hãy lấy khoảnh khắc con cá cuoói cùng rớt khỏi dĩa"
+        },
+        {
+          "number": "E2",
+          "description": "Người đầu bếp đổ bột vào một tô cá để chiên. Hãy lấy khoảnh khắc đầu tiên mà chiếc đũa của người đầu bếp chạm vào cá để trộn bột."
+        },
+        {
+          "number": "E3",
+          "description": "Tiếp theo, người đầu bếp này dùng đũa để kiểm tra độ nóng của dầu. Hãy lấy khoảnh khắc đầu tiên chiếc đũa được nhấc ra khỏi dầu."
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    "submission_validation": {
+      "valid": true,
+      "results": [
+        {
+          "video_id": "L25_V042",
+          "frame_indices": [
+            150,
+            180,
+            210
+          ],
+          "line_number": 1
+        },
+        {
+          "video_id": "L24_V028",
+          "frame_indices": [
+            120,
+            150,
+            180
+          ],
+          "line_number": 2
+        },
+        {
+          "video_id": "L26_V321",
+          "frame_indices": [
+            200,
+            230,
+            260
+          ],
+          "line_number": 3
+        },
+        {
+          "video_id": "L25_V041",
+          "frame_indices": [
+            100,
+            130,
+            160
+          ],
+          "line_number": 4
+        },
+        {
+          "video_id": "L24_V029",
+          "frame_indices": [
+            140,
+            170,
+            200
+          ],
+          "line_number": 5
+        },
+        {
+          "video_id": "L26_V322",
+          "frame_indices": [
+            180,
+            210,
+            240
+          ],
+          "line_number": 6
+        },
+        {
+          "video_id": "L25_V043",
+          "frame_indices": [
+            160,
+            190,
+            220
+          ],
+          "line_number": 7
+        },
+        {
+          "video_id": "L24_V030",
+          "frame_indices": [
+            110,
+            140,
+            170
+          ],
+          "line_number": 8
+        },
+        {
+          "video_id": "L26_V323",
+          "frame_indices": [
+            190,
+            220,
+            250
+          ],
+          "line_number": 9
+        },
+        {
+          "video_id": "L25_V044",
+          "frame_indices": [
+            170,
+            200,
+            230
+          ],
+          "line_number": 10
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "statistics": {
+        "total_lines": 10,
+        "valid_lines": 10,
+        "invalid_lines": 0,
+        "unique_videos": [
+          "L25_V041",
+          "L26_V323",
+          "L26_V322",
+          "L26_V321",
+          "L25_V043",
+          "L25_V044",
+          "L24_V028",
+          "L25_V042",
+          "L24_V029",
+          "L24_V030"
+        ],
+        "frame_ranges": [
+          {
+            "min": 150,
+            "max": 210,
+            "span": 60
+          },
+          {
+            "min": 120,
+            "max": 180,
+            "span": 60
+          },
+          {
+            "min": 200,
+            "max": 260,
+            "span": 60
+          },
+          {
+            "min": 100,
+            "max": 160,
+            "span": 60
+          },
+          {
+            "min": 140,
+            "max": 200,
+            "span": 60
+          },
+          {
+            "min": 180,
+            "max": 240,
+            "span": 60
+          },
+          {
+            "min": 160,
+            "max": 220,
+            "span": 60
+          },
+          {
+            "min": 110,
+            "max": 170,
+            "span": 60
+          },
+          {
+            "min": 190,
+            "max": 250,
+            "span": 60
+          },
+          {
+            "min": 170,
+            "max": 230,
+            "span": 60
+          }
+        ]
+      }
+    },
+    "temporal_analysis": {
+      "consistent_videos": [
+        {
+          "video_id": "L25_V042",
+          "frames": [
+            150,
+            180,
+            210
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L24_V028",
+          "frames": [
+            120,
+            150,
+            180
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L26_V321",
+          "frames": [
+            200,
+            230,
+            260
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L25_V041",
+          "frames": [
+            100,
+            130,
+            160
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L24_V029",
+          "frames": [
+            140,
+            170,
+            200
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L26_V322",
+          "frames": [
+            180,
+            210,
+            240
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L25_V043",
+          "frames": [
+            160,
+            190,
+            220
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L24_V030",
+          "frames": [
+            110,
+            140,
+            170
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L26_V323",
+          "frames": [
+            190,
+            220,
+            250
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L25_V044",
+          "frames": [
+            170,
+            200,
+            230
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        }
+      ],
+      "inconsistent_videos": [],
+      "statistics": {
+        "total_videos": 10,
+        "consistent_count": 10,
+        "inconsistent_count": 0
+      }
+    },
+    "overall_score": 100,
+    "recommendations": []
+  },
+  {
+    "query_file": "data\\queries-pack-0\\query-p1-6-trake.txt",
+    "submission_file": "submission\\query-p1-6-trake.csv",
+    "query_validation": {
+      "valid": true,
+      "events": [
+        {
+          "number": "E1",
+          "description": "Một người  đang cắt đôi ổ bánh mì có rắc mè rồi đem nướng trên chảo. Hãy lấy khoảnh khắc chiếc dao cắt qua hoàn toàn chiếc bánh."
+        },
+        {
+          "number": "E2",
+          "description": "Sau đó người này rắc bột lên những miếng thịt, trong quá trình này người đầu bếp lật những miếng thịt để rắc bột đều hai mặt. Hãy lấy khoảnh khắc đầu tiên người đầu bếp này buông tay khỏi miếng thịt sau khi lật miếng thịt đầu tiên."
+        },
+        {
+          "number": "E3",
+          "description": "Các miếng thịt sau đó được đem đi áp chảo cùng với bơ (3 ngang 1 dọc theo chiều của camera). Hãy lấy khoảnh khắc đầu tiên người đầu bếp cầm vào chảo để nhấc lên đảo bơ đều xung quanh."
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        "Event E2 description is very long"
+      ]
+    },
+    "submission_validation": {
+      "valid": true,
+      "results": [
+        {
+          "video_id": "L25_V042",
+          "frame_indices": [
+            150,
+            180,
+            210
+          ],
+          "line_number": 1
+        },
+        {
+          "video_id": "L24_V028",
+          "frame_indices": [
+            120,
+            150,
+            180
+          ],
+          "line_number": 2
+        },
+        {
+          "video_id": "L26_V321",
+          "frame_indices": [
+            200,
+            230,
+            260
+          ],
+          "line_number": 3
+        },
+        {
+          "video_id": "L25_V041",
+          "frame_indices": [
+            100,
+            130,
+            160
+          ],
+          "line_number": 4
+        },
+        {
+          "video_id": "L24_V029",
+          "frame_indices": [
+            140,
+            170,
+            200
+          ],
+          "line_number": 5
+        },
+        {
+          "video_id": "L26_V322",
+          "frame_indices": [
+            180,
+            210,
+            240
+          ],
+          "line_number": 6
+        },
+        {
+          "video_id": "L25_V043",
+          "frame_indices": [
+            160,
+            190,
+            220
+          ],
+          "line_number": 7
+        },
+        {
+          "video_id": "L24_V030",
+          "frame_indices": [
+            110,
+            140,
+            170
+          ],
+          "line_number": 8
+        },
+        {
+          "video_id": "L26_V323",
+          "frame_indices": [
+            190,
+            220,
+            250
+          ],
+          "line_number": 9
+        },
+        {
+          "video_id": "L25_V044",
+          "frame_indices": [
+            170,
+            200,
+            230
+          ],
+          "line_number": 10
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "statistics": {
+        "total_lines": 10,
+        "valid_lines": 10,
+        "invalid_lines": 0,
+        "unique_videos": [
+          "L25_V041",
+          "L26_V323",
+          "L26_V322",
+          "L26_V321",
+          "L25_V043",
+          "L25_V044",
+          "L24_V028",
+          "L25_V042",
+          "L24_V029",
+          "L24_V030"
+        ],
+        "frame_ranges": [
+          {
+            "min": 150,
+            "max": 210,
+            "span": 60
+          },
+          {
+            "min": 120,
+            "max": 180,
+            "span": 60
+          },
+          {
+            "min": 200,
+            "max": 260,
+            "span": 60
+          },
+          {
+            "min": 100,
+            "max": 160,
+            "span": 60
+          },
+          {
+            "min": 140,
+            "max": 200,
+            "span": 60
+          },
+          {
+            "min": 180,
+            "max": 240,
+            "span": 60
+          },
+          {
+            "min": 160,
+            "max": 220,
+            "span": 60
+          },
+          {
+            "min": 110,
+            "max": 170,
+            "span": 60
+          },
+          {
+            "min": 190,
+            "max": 250,
+            "span": 60
+          },
+          {
+            "min": 170,
+            "max": 230,
+            "span": 60
+          }
+        ]
+      }
+    },
+    "temporal_analysis": {
+      "consistent_videos": [
+        {
+          "video_id": "L25_V042",
+          "frames": [
+            150,
+            180,
+            210
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L24_V028",
+          "frames": [
+            120,
+            150,
+            180
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L26_V321",
+          "frames": [
+            200,
+            230,
+            260
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L25_V041",
+          "frames": [
+            100,
+            130,
+            160
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L24_V029",
+          "frames": [
+            140,
+            170,
+            200
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L26_V322",
+          "frames": [
+            180,
+            210,
+            240
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L25_V043",
+          "frames": [
+            160,
+            190,
+            220
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L24_V030",
+          "frames": [
+            110,
+            140,
+            170
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L26_V323",
+          "frames": [
+            190,
+            220,
+            250
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        },
+        {
+          "video_id": "L25_V044",
+          "frames": [
+            170,
+            200,
+            230
+          ],
+          "gaps": [
+            30,
+            30
+          ]
+        }
+      ],
+      "inconsistent_videos": [],
+      "statistics": {
+        "total_videos": 10,
+        "consistent_count": 10,
+        "inconsistent_count": 0
+      }
+    },
+    "overall_score": 100,
+    "recommendations": []
+  }
+]
